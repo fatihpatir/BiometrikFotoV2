@@ -1,0 +1,9 @@
+BiometrikFoto — Üçüncü Taraf Lisans Bildirimleri
+
+1. Google MediaPipe Tasks Vision (@mediapipe/tasks-vision) & Pretrained Models
+   - Modeller: face_landmarker.task, selfie_segmenter.tflite ve WASM çalışma zamanı (ilk açılışta resmi Google/jsDelivr CDN üzerinden indirilip tarayıcıda önbelleğe alınır)
+   - Lisans: Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+   - Telif Hakkı: The MediaPipe Authors / Google LLC
+
+2. React, React DOM, Lucide Icons, Tailwind CSS, Vite, Vite PWA
+   - Lisans: MIT License / ISC License
