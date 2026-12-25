@@ -7,7 +7,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig(({ command, mode }) => {
   const env = loadEnv(mode, '.', '');
   const basePath =
-    env.VITE_BASE_PATH || (command === 'build' ? '/BiometrikFoto/' : '/');
+    env.VITE_BASE_PATH || (command === 'build' ? '/BiometrikFotoV2/' : '/');
 
   return {
     base: basePath,
